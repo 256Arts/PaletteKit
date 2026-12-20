@@ -1,6 +1,6 @@
 # PaletteKit
 
-A shared, storage-agnostic **perceptual color engine** for Jayden's palette apps
+A shared, storage-agnostic **perceptual color engine** for 256 Arts palette apps
 (Palette 3D, Sprite Pencil, Sprite Catalog). Each app maps to and from its own
 8-bit / SwiftData / file types via small adapters, but the color model, conversions,
 generation, text formats, and premade content live here once.
